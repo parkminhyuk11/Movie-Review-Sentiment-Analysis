@@ -1,0 +1,36 @@
+{
+  "selected_model": "NB",
+  "selection": "validation macro-F1; fixed before test",
+  "records": [
+    {
+      "model": "A_majority",
+      "accuracy": 0.5016666666666667,
+      "macro_f1": 0.3340732519422864,
+      "seconds": 0.0,
+      "best_epoch": 0
+    },
+    {
+      "model": "NB",
+      "accuracy": 0.797,
+      "macro_f1": 0.796084623876582,
+      "seconds": 0.20012383499999942,
+      "best_epoch": 0
+    },
+    {
+      "model": "B_GRU",
+      "accuracy": 0.7576666666666667,
+      "macro_f1": 0.7576653472891131,
+      "seconds": 10.066603861999965,
+      "best_epoch": 4,
+      "parameters": 924034
+    },
+    {
+      "model": "C_GRU",
+      "accuracy": 0.759,
+      "macro_f1": 0.7589303308656201,
+      "seconds": 9.213806146000024,
+      "best_epoch": 4,
+      "parameters": 924034
+    }
+  ]
+}

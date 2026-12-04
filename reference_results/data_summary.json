@@ -1,0 +1,44 @@
+{
+  "cleaning_train": {
+    "raw": 150000,
+    "empty_removed": 5,
+    "conflict_rows_removed": 1670,
+    "duplicates_removed": 2475,
+    "clean": 145850
+  },
+  "cleaning_test": {
+    "raw": 50000,
+    "empty_removed": 3,
+    "conflict_rows_removed": 382,
+    "duplicates_removed": 582,
+    "clean": 49033,
+    "cross_split_removed": 676
+  },
+  "sizes": {
+    "train": 20000,
+    "valid": 3000,
+    "test": 48357
+  },
+  "class_counts": {
+    "train": {
+      "0": 10033,
+      "1": 9967
+    },
+    "valid": {
+      "0": 1505,
+      "1": 1495
+    },
+    "test": {
+      "1": 24334,
+      "0": 24023
+    }
+  },
+  "vocab_size": 14046,
+  "valid_oov_count": 9221,
+  "valid_token_count": 32327,
+  "valid_oov_rate": 0.28524143904476135,
+  "max_length": 31,
+  "train_truncation_rate": 0.04575,
+  "train_length_median": 8.0,
+  "near_duplicate_note": "정규화 문장 일치만 제거; 의미상 유사한 변형 문장을 완전히 판별하지는 못함"
+}

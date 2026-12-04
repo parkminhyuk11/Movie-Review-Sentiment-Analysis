@@ -1,0 +1,7 @@
+{
+  "seed": 42, "train_size": 20000, "valid_size": 3000,
+  "min_freq": 2, "max_vocab": 20000, "max_length_cap": 60,
+  "embedding_dim": 64, "hidden_dim": 64, "batch_size": 128,
+  "epochs": 5, "patience": 2, "learning_rate": 0.002,
+  "dropouts": [0.0, 0.3], "threads": 2
+}
